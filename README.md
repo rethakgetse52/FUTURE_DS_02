@@ -1,85 +1,48 @@
-# README — IBM Telco Customer Churn Analysis
-## Project Overview
+# FUTURE_DS_02 — IBM Telco Customer Churn Analysis
 
-This project analyzes customer churn behavior using the IBM Telco Customer Churn dataset. The objective is to identify the main factors influencing customer attrition and provide actionable business recommendations to improve customer retention.
+## Overview
 
-The analysis focuses on customer demographics, service usage, contract types, payment methods, and billing information to uncover patterns associated with churn.
+This project analyzes customer churn using the IBM Telco Customer Churn dataset. The goal is to identify customer segments and service attributes associated with attrition and recommend practical retention strategies.
 
-## Dataset Information
-Dataset: IBM Telco Customer Churn
-Total Customers: 7 043
-Monthly Revenue: $456 116.60
-Total Revenue: $16 056 168.70
-Overall Churn Rate: 26.5%
-Business Problem
+## Repository File
 
-## Customer churn directly impacts recurring revenue, customer lifetime value, and profitability. The goal of this project is to:
+- `IBM Customer Churn.docx` — full report, analysis, and recommendations
 
-Understand why customers leave
-Identify high-risk customer segments
-Discover key churn drivers
-Recommend strategies to reduce churn
-# Tools & Technologies
-Excel
-Power BI
-MS Word
-## 1. Data Cleaning
-Removed missing or inconsistent values
-Converted data types
-Prepared categorical variables for analysis
-## 2. Exploratory Data Analysis (EDA)
+## Dataset
 
-## Analyzed:
+The project uses the IBM Telco Customer Churn sample dataset. The dataset contains customer account, service, demographic, billing, and churn fields. The reported dataset summary includes 7,043 customers, an overall churn rate of 26.5%, and total monthly revenue of $456,116.60.
 
-Customer demographics
-Contract types
-Internet services
-Payment methods
-Monthly and total charges
-Customer tenure
-## 3. Churn Analysis
+## Methodology
 
-## Compared churn behavior across:
+1. Cleaned and prepared the source data.
+2. Completed exploratory data analysis across customer and service attributes.
+3. Compared churn behavior by contract, internet service, payment method, tenure, and billing level.
+4. Summarized findings in charts and a written report.
 
-Contract categories
-Internet service types
-Payment methods
-Senior citizen status
-Billing levels
-#4. Visualization
+## Key Insights
 
-## Created visual dashboards and charts to highlight:
+- Month-to-month customers show the highest switching risk because they lack long-term contractual commitment.
+- Fiber-optic customers have elevated churn rates, potentially reflecting price or service-quality concerns.
+- Customers using electronic checks show more churn risk than customers using other payment methods.
+- Senior customers may face higher friction through technical support or billing complexity.
 
-Churn distribution
-Revenue breakdown
-High-risk customer groups
-Key business trends
-Key Insights
-Customers Without Long-Term Contracts Churn More
+## Tools
 
-## Month-to-month customers are significantly more likely to leave due to:
+- Microsoft Excel
+- Microsoft Power BI
+- Microsoft Word
 
-Low switching costs
-No contractual commitment
-Easy competitor comparison
-Fiber Customers Have Higher Churn
+## Recommendations
 
-## Fiber optic users show elevated churn rates, possibly because of:
+- Encourage high-risk customers to move from month-to-month plans to longer contracts.
+- Review fiber-optic pricing, support quality, and service reliability.
+- Investigate the electronic-check user experience and encourage lower-friction payment options.
+- Improve technical support and billing usability for senior customers.
 
-Higher pricing
-Service quality expectations
-Competitive alternatives
-Electronic Check Users Churn More Frequently
+## Privacy
 
-## Customers using electronic checks demonstrate higher churn risk due to:
+The project uses a de-identified public sample dataset and should not be presented as evidence about any individual customer.
 
-Payment friction
-Lower customer commitment
-Financial instability indicators
-Senior Citizens Are More Likely to Churn
+## Author
 
-## Potential contributing factors:
-
-Difficulty with technical support
-Billing complexity
-Service usability challenges
+Nathaniel Rethakgetse Mokoena
